@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Bricolage_Grotesque, Manrope } from "next/font/google";
 import "./globals.css";
 
-const fontSans = Plus_Jakarta_Sans({
+const fontDisplay = Bricolage_Grotesque({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-display",
+});
+
+const fontBody = Manrope({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-body",
 });
 
 export const metadata: Metadata = {
   title: "thrumble.opticals — Precision Optometry, Designer Eyewear & Optical Lab ERP",
-  description: "Browse authentic designer frames, digital progressive and blue-cut lenses, global eyewear brands, and store branches with optical labs \u2014 powered live by thrumble.opticals ERP.",
+  description:
+    "Browse authentic designer frames, digital progressive and blue-cut lenses, global eyewear brands, and store branches with optical labs — powered live by thrumble.opticals ERP.",
 };
 
 export default function RootLayout({
@@ -18,8 +26,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${fontSans.className} bg-white text-slate-900 antialiased`}>
+    <html lang="en" className={`${fontDisplay.variable} ${fontBody.variable}`}>
+      <body className="font-body bg-[#FFFFFF] text-[#111214] antialiased selection:bg-[#0284C7]/15 selection:text-[#111214]">
         {children}
       </body>
     </html>
