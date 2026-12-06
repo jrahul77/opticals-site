@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Mail, Phone, MapPin, Clock, ArrowUpRight } from "lucide-react";
-import { APP_CONFIG } from "@/lib/defaults";
+import { APP_CONFIG, FOOTER_CREDITS } from "@/lib/defaults";
 import type { CmsContent } from "@/lib/types";
 
 export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: string }) {
@@ -126,7 +126,7 @@ export function Footer({ cms, apiBaseUrl }: { cms: CmsContent; apiBaseUrl: strin
       <div className="border-t border-[#3B241A]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#A88E7D]">
           <div>
-            &copy; {new Date().getFullYear()} {cms.site_name}. Connected to Laravel Optical ERP Backend.
+            {FOOTER_CREDITS}
           </div>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-[#FDF6EC] transition-colors">

@@ -1,8 +1,15 @@
 import type { CmsContent } from "./types";
 
+export const BRAND_LOGO_TEXT =
+  process.env.NEXT_PUBLIC_LOGO_TEXT?.trim() || "ThemeStacker Opticals";
+
+export const FOOTER_CREDITS =
+  process.env.NEXT_PUBLIC_FOOTER_CREDITS?.trim() || "Copyright ThemeStacker";
+
 export const APP_CONFIG = {
   slug: "opticals",
-  brand: "thrumble.opticals",
+  brand: BRAND_LOGO_TEXT,
+  footerCredits: FOOTER_CREDITS,
   defaultApiUrl: "http://127.0.0.1:8009",
   frontendPort: 3009,
   navShowcaseLabel: "Eyewear Catalog",
@@ -54,7 +61,7 @@ export const APP_CONFIG = {
   {
     "step": "01",
     "title": "Digital Optometry Exam",
-    "desc": "Precision clinical optometry testing with digital prescription archiving inside thrumble.opticals."
+    "desc": `Precision clinical optometry testing with digital prescription archiving inside ${BRAND_LOGO_TEXT}.`
   },
   {
     "step": "02",
@@ -75,14 +82,14 @@ export const APP_CONFIG = {
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
-  "site_name": "thrumble.opticals",
+  "site_name": BRAND_LOGO_TEXT,
   "tagline": "Independent Eyewear Atelier, Optometry Studios & Optical Lab ERP",
-  "logo_text": "thrumble.opticals",
+  "logo_text": BRAND_LOGO_TEXT,
   "announcement_bar": "FSA / HSA & Vision Insurance Friendly \u2022 Complimentary Digital Eye Exam Consultation at All US Studios",
   "announcement_active": true,
   "hero_badge": "Clinical Optometry \u2022 Independent US Eyewear & Lab ERP",
   "hero_title": "Crystal-Clear Vision, Designer Frames & In-House Precision Lens Lab",
-  "hero_subtitle": "Browse independent designer frames, digital progressive and blue-light lenses, FSA/HSA-eligible eyewear, and US studio locations with in-house optical labs \u2014 powered live by thrumble.opticals ERP.",
+  "hero_subtitle": `Browse independent designer frames, digital progressive and blue-light lenses, FSA/HSA-eligible eyewear, and US studio locations with in-house optical labs \u2014 powered live by ${BRAND_LOGO_TEXT} ERP.`,
   "hero_cta_text": "Book Digital Eye Exam",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Explore Eyewear Catalog",
@@ -151,7 +158,7 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "showcase_title": "Live Eyewear Catalog, Designer Brands & US Studios",
-  "showcase_subtitle": "Synced directly from our thrumble.opticals Laravel ERP \u2014 filter frames, prescription lenses, and contact lenses in USD by category and brand.",
+  "showcase_subtitle": `Synced directly from our ${BRAND_LOGO_TEXT} Laravel ERP \u2014 filter frames, prescription lenses, and contact lenses in USD by category and brand.`,
   "testimonials_json": [
     {
       "name": "Liam McAllister",
@@ -178,7 +185,7 @@ export const DEFAULT_CMS: CmsContent = {
   "faq_json": [
     {
       "question": "Are the frames, lenses, and brands shown live from your studio inventory?",
-      "answer": "Yes! Every product SKU, retail price, studio USD price, brand, category, and in-house lab badge loads directly from thrumble.opticals ERP."
+      "answer": `Yes! Every product SKU, retail price, studio USD price, brand, category, and in-house lab badge loads directly from ${BRAND_LOGO_TEXT} ERP.`
     },
     {
       "question": "How do I book an eye exam or frame styling appointment?",
@@ -197,9 +204,9 @@ export const DEFAULT_CMS: CmsContent = {
   "cta_banner_subtitle": "Book a comprehensive digital eye exam or visit our studios in New York, Los Angeles, Austin, or Seattle.",
   "cta_banner_button_text": "Schedule Eye Exam",
   "cta_banner_button_link": "/contact",
-  "about_title": "About thrumble.opticals",
+  "about_title": `About ${BRAND_LOGO_TEXT}`,
   "about_subtitle": "Combining clinical optometry, precision lens manufacturing, and independent eyewear design.",
-  "about_story": "thrumble.opticals bridges the gap between clinical eye-care precision and independent American eyewear design. Powered by our Optical Studio & Lab ERP, we maintain longitudinal customer prescription records, stock authentic global frame and lens houses, accept FSA/HSA benefits, and track every pair through our optical edging laboratory and quality-control desk for guaranteed visual comfort.",
+  "about_story": `${BRAND_LOGO_TEXT} bridges the gap between clinical eye-care precision and independent American eyewear design. Powered by our Optical Studio & Lab ERP, we maintain longitudinal customer prescription records, stock authentic global frame and lens houses, accept FSA/HSA benefits, and track every pair through our optical edging laboratory and quality-control desk for guaranteed visual comfort.`,
   "mission": "To deliver accurate clinical vision care and impeccably crafted eyewear with transparent USD pricing and lifelong aftercare.",
   "vision": "To be the most trusted independent optical studio network where precision optometry and contemporary style elevate everyday sight.",
   "values_json": [
@@ -238,9 +245,9 @@ export const DEFAULT_CMS: CmsContent = {
   "contact_address": "1510 South Congress Avenue, Suite 104, Austin, TX 78704",
   "business_hours": "Mon \u2013 Sun: 10:00 AM \u2013 7:00 PM EST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Personal & Optical Information Collected\nWhen you book an eye exam, inquire about eyewear, or place an order with thrumble.opticals, we collect your name, contact details, preferred studio, and (during optometry visits) eye measurements and spectacle/contact lens prescriptions.\n\n## 2. How We Use Your Data\nWe use your information to schedule optometry exams, craft custom lenses in our optical lab, prepare FSA/HSA and vision insurance itemized receipts, fulfill warranty or repair requests, and enable effortless future reorders.\n\n## 3. Protection of Prescription Records\nOptical prescriptions, eye measurements, and customer billing histories are securely archived inside our access-controlled Optical ERP in alignment with US healthcare privacy standards and applicable state privacy laws, including the California Consumer Privacy Act (CCPA) and New York SHIELD Act.\n\n## 4. No Third-Party Sale\nWe never sell customer data. Details are shared only with authorized lens laboratories when fabricating specialized custom optics or with vision insurance carriers at your explicit request.\n\n## 5. Privacy Contact\nTo request a copy of your prescription or exercise your CCPA/state privacy rights, write to care@thrumble-opticals.com.",
-  "terms_of_service_content": "## 1. Product Catalog & Pricing\nEyewear frames, lenses, and USD prices listed on this site are synced from thrumble.opticals ERP. Applicable state sales tax (where required for non-prescription eyewear) is calculated at studio checkout. Eligible purchases qualify for FSA/HSA payment and itemized out-of-network vision insurance receipts.\n\n## 2. Custom Prescription Lenses\nPrescription lenses are custom-edged to your individual optical parameters and frame geometry; once lab processing begins, custom lens orders cannot be cancelled except under our adaptation guarantee.\n\n## 3. Adaptation & Warranty Support\nWe offer a 30-day prescription adaptation check and honor manufacturer warranties against coating peeling or manufacturing defects.\n\n## 4. Eye Examination Notice\nOptometry eye exams screen for refractive accuracy and visual comfort; for medical ocular pathology, our licensed optometrists will refer you to an ophthalmologist. Copies of your finalized prescription are provided in compliance with the FTC Eyeglass Rule.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of New York, USA (and applicable California consumer protections including CCPA for California residents), subject to the jurisdiction of courts in New York County, NY.",
-  "footer_description": "Independent eyewear atelier, clinical optometry & in-house optical labs powered by thrumble.opticals ERP.",
+  "privacy_policy_content": `## 1. Personal & Optical Information Collected\nWhen you book an eye exam, inquire about eyewear, or place an order with ${BRAND_LOGO_TEXT}, we collect your name, contact details, preferred studio, and (during optometry visits) eye measurements and spectacle/contact lens prescriptions.\n\n## 2. How We Use Your Data\nWe use your information to schedule optometry exams, craft custom lenses in our optical lab, prepare FSA/HSA and vision insurance itemized receipts, fulfill warranty or repair requests, and enable effortless future reorders.\n\n## 3. Protection of Prescription Records\nOptical prescriptions, eye measurements, and customer billing histories are securely archived inside our access-controlled Optical ERP in alignment with US healthcare privacy standards and applicable state privacy laws, including the California Consumer Privacy Act (CCPA) and New York SHIELD Act.\n\n## 4. No Third-Party Sale\nWe never sell customer data. Details are shared only with authorized lens laboratories when fabricating specialized custom optics or with vision insurance carriers at your explicit request.\n\n## 5. Privacy Contact\nTo request a copy of your prescription or exercise your CCPA/state privacy rights, write to care@thrumble-opticals.com.`,
+  "terms_of_service_content": `## 1. Product Catalog & Pricing\nEyewear frames, lenses, and USD prices listed on this site are synced from ${BRAND_LOGO_TEXT} ERP. Applicable state sales tax (where required for non-prescription eyewear) is calculated at studio checkout. Eligible purchases qualify for FSA/HSA payment and itemized out-of-network vision insurance receipts.\n\n## 2. Custom Prescription Lenses\nPrescription lenses are custom-edged to your individual optical parameters and frame geometry; once lab processing begins, custom lens orders cannot be cancelled except under our adaptation guarantee.\n\n## 3. Adaptation & Warranty Support\nWe offer a 30-day prescription adaptation check and honor manufacturer warranties against coating peeling or manufacturing defects.\n\n## 4. Eye Examination Notice\nOptometry eye exams screen for refractive accuracy and visual comfort; for medical ocular pathology, our licensed optometrists will refer you to an ophthalmologist. Copies of your finalized prescription are provided in compliance with the FTC Eyeglass Rule.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of New York, USA (and applicable California consumer protections including CCPA for California residents), subject to the jurisdiction of courts in New York County, NY.`,
+  "footer_description": `Independent eyewear atelier, clinical optometry & in-house optical labs powered by ${BRAND_LOGO_TEXT} ERP.`,
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/opticals-erp",
     "twitter": "https://x.com/opticals_erp",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Sora } from "next/font/google";
 import "./globals.css";
+import { BRAND_LOGO_TEXT } from "@/lib/defaults";
 
 const fontDisplay = Fraunces({
   subsets: ["latin"],
@@ -16,9 +17,9 @@ const fontBody = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.opticals — Independent Eyewear Atelier, Optometry Studios & Lab ERP",
+  title: `${BRAND_LOGO_TEXT} — Independent Eyewear Atelier, Optometry Studios & Lab ERP`,
   description:
-    "Browse independent designer frames, digital progressive and blue-light lenses, FSA/HSA-eligible eyewear, and US optometry studios with in-house optical labs — powered live by thrumble.opticals ERP.",
+    `Browse independent designer frames, digital progressive and blue-light lenses, FSA/HSA-eligible eyewear, and US optometry studios with in-house optical labs — powered live by ${BRAND_LOGO_TEXT} ERP.`,
 };
 
 export default function RootLayout({
