@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
-import { Bricolage_Grotesque, Manrope } from "next/font/google";
+import { Fraunces, Sora } from "next/font/google";
 import "./globals.css";
 
-const fontDisplay = Bricolage_Grotesque({
+const fontDisplay = Fraunces({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["500", "600", "700", "800"],
+  style: ["normal", "italic"],
   variable: "--font-display",
 });
 
-const fontBody = Manrope({
+const fontBody = Sora({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-body",
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.opticals — Precision Optometry, Designer Eyewear & Optical Lab ERP",
+  title: "thrumble.opticals — Independent Eyewear Atelier, Optometry Studios & Lab ERP",
   description:
-    "Browse authentic designer frames, digital progressive and blue-cut lenses, global eyewear brands, and store branches with optical labs — powered live by thrumble.opticals ERP.",
+    "Browse independent designer frames, digital progressive and blue-light lenses, FSA/HSA-eligible eyewear, and US optometry studios with in-house optical labs — powered live by thrumble.opticals ERP.",
 };
 
 export default function RootLayout({
@@ -27,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${fontDisplay.variable} ${fontBody.variable}`}>
-      <body className="font-body bg-[#FFFFFF] text-[#111214] antialiased selection:bg-[#0284C7]/15 selection:text-[#111214]">
+      <body className="font-body bg-[#FDF6EC] text-[#2D1B14] antialiased selection:bg-[#D95D39]/20 selection:text-[#2D1B14]">
         {children}
       </body>
     </html>

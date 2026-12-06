@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Plus } from "lucide-react";
+import { Plus, Minus } from "lucide-react";
 import type { FaqItem } from "@/lib/types";
 
 export function FaqAccordion({ items }: { items: FaqItem[] }) {
@@ -10,41 +10,42 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
   if (!items || items.length === 0) return null;
 
   return (
-    <div className="border-b border-[#E4E4E7]">
+    <div className="space-y-3.5">
       {items.map((item, idx) => {
         const isOpen = openIdx === idx;
         return (
-          <div key={idx} className="border-t border-[#E4E4E7]">
+          <div
+            key={idx}
+            className={`rounded-2xl border bg-[#FFFDF9] transition-colors ${
+              isOpen ? "border-[#D95D39]/50 shadow-sm shadow-[#2D1B14]/5" : "border-[#E6D5C1]"
+            }`}
+          >
             <button
               type="button"
               onClick={() => setOpenIdx(isOpen ? null : idx)}
               aria-expanded={isOpen}
-              className="group w-full flex items-center justify-between gap-6 py-6 text-left transition-colors"
+              className="group w-full flex items-center justify-between gap-5 px-6 py-5 text-left transition-colors"
             >
               <div className="flex items-baseline gap-4">
-                <span className="font-mono text-xs text-[#71717A] shrink-0">
+                <span className="font-mono text-xs font-semibold text-[#D95D39] shrink-0">
                   {String(idx + 1).padStart(2, "0")}
                 </span>
-                <span className="font-display font-semibold text-[#111214] text-base sm:text-lg tracking-[-0.01em] group-hover:text-[#0284C7] transition-colors">
+                <span className="font-display font-semibold text-[#2D1B14] text-base sm:text-lg tracking-[-0.01em] group-hover:text-[#D95D39] transition-colors">
                   {item.question}
                 </span>
               </div>
               <span
-                className={`w-9 h-9 rounded-full border flex items-center justify-center shrink-0 transition-all duration-300 ${
+                className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-colors duration-200 ${
                   isOpen
-                    ? "bg-[#111214] border-[#111214] text-white"
-                    : "bg-white border-[#E4E4E7] text-[#111214] group-hover:border-[#111214]"
+                    ? "bg-[#D95D39] text-[#FFFDF9]"
+                    : "bg-[#F6E7D4] text-[#D95D39] group-hover:bg-[#D95D39] group-hover:text-[#FFFDF9]"
                 }`}
               >
-                <Plus
-                  className={`w-4 h-4 transition-transform duration-300 ${
-                    isOpen ? "rotate-45" : ""
-                  }`}
-                />
+                {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
               </span>
             </button>
             {isOpen && (
-              <div className="pb-6 pl-8 sm:pl-10 pr-12 text-sm sm:text-[15px] text-[#52525B] leading-relaxed">
+              <div className="px-6 pb-6 pl-14 sm:pl-16 pr-10 text-sm sm:text-[15px] text-[#6B4F43] leading-relaxed">
                 {item.answer}
               </div>
             )}

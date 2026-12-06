@@ -94,21 +94,21 @@ export function ContactForm() {
   }
 
   const inputClass =
-    "w-full rounded-2xl border border-[#E4E4E7] bg-[#F4F4F6]/60 px-4 py-3 text-sm text-[#111214] placeholder:text-[#A1A1AA] focus:bg-[#FFFFFF] focus:outline-none focus:border-[#111214] focus:ring-2 focus:ring-[#111214]/10 transition";
+    "w-full rounded-2xl border border-[#E6D5C1] bg-[#FDF6EC] px-4 py-3 text-sm text-[#2D1B14] placeholder:text-[#9A7E6E] focus:bg-[#FFFDF9] focus:outline-none focus:border-[#D95D39] focus:ring-2 focus:ring-[#D95D39]/15 transition";
 
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-[#FFFFFF] rounded-[2rem] border border-[#E4E4E7] p-6 sm:p-10 space-y-6"
+      className="bg-[#FFFDF9] rounded-[2rem] border border-[#E6D5C1] p-6 sm:p-10 space-y-6 shadow-sm shadow-[#2D1B14]/5"
     >
-      <div className="pb-5 border-b border-[#E4E4E7]">
-        <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0284C7] mb-1.5">
+      <div className="pb-5 border-b border-[#E6D5C1]">
+        <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#4A6B53] mb-1.5">
           Appointment &amp; Inquiry Desk
         </div>
-        <h2 className="font-display text-2xl font-semibold text-[#111214] tracking-[-0.02em]">
+        <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#2D1B14] tracking-[-0.02em]">
           Send Us an Inquiry
         </h2>
-        <p className="text-sm text-[#52525B] mt-1.5 leading-relaxed">
+        <p className="text-sm text-[#6B4F43] mt-1.5 leading-relaxed">
           Every submission is logged immediately in the {APP_CONFIG.brand} Laravel Admin Panel under Contact Inquiries.
         </p>
       </div>
@@ -117,19 +117,19 @@ export function ContactForm() {
         <div
           className={`rounded-2xl p-4 border flex items-start gap-3 text-sm ${
             result.type === "success"
-              ? "bg-[#F4F4F6] border-[#0284C7]/30 text-[#111214]"
+              ? "bg-[#4A6B53]/10 border-[#4A6B53]/30 text-[#2D1B14]"
               : "bg-rose-50 border-rose-200 text-rose-900"
           }`}
         >
           {result.type === "success" ? (
-            <CheckCircle2 className="w-5 h-5 text-[#0284C7] shrink-0 mt-0.5" />
+            <CheckCircle2 className="w-5 h-5 text-[#4A6B53] shrink-0 mt-0.5" />
           ) : (
             <AlertCircle className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
           )}
           <div>
             <div className="font-semibold">{result.message}</div>
             {result.ref && (
-              <div className="text-xs mt-1.5 font-mono bg-[#FFFFFF] inline-block px-2.5 py-1 rounded-full border border-[#E4E4E7] text-[#111214]">
+              <div className="text-xs mt-1.5 font-mono bg-[#FFFDF9] inline-block px-2.5 py-1 rounded-full border border-[#E6D5C1] text-[#2D1B14]">
                 Reference ID: {result.ref}
               </div>
             )}
@@ -139,7 +139,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
             Full Name *
           </label>
           <input
@@ -152,7 +152,7 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
             Email Address *
           </label>
           <input
@@ -165,19 +165,19 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
             Phone Number
           </label>
           <input
             type="tel"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91 98765 43210"
+            placeholder="+1 (512) 555-0183"
             className={inputClass}
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
             Organization / Affiliation
           </label>
           <input
@@ -192,7 +192,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div className="sm:col-span-2">
-          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+          <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
             Inquiry Category
           </label>
           <select
@@ -210,7 +210,7 @@ export function ContactForm() {
 
         {APP_CONFIG.extraFields.map((field) => (
           <div key={field.key}>
-            <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+            <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
               {field.label}
             </label>
             <input
@@ -227,7 +227,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+        <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
           Subject *
         </label>
         <input
@@ -241,7 +241,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#52525B] mb-2">
+        <label className="block text-xs font-semibold uppercase tracking-[0.1em] text-[#6B4F43] mb-2">
           Message *
         </label>
         <textarea
@@ -259,7 +259,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={submitting}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#111214] hover:bg-[#0284C7] text-white text-sm font-semibold tracking-wide transition-colors disabled:opacity-60"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#D95D39] hover:bg-[#BF4B2A] text-[#FFFDF9] text-sm font-semibold tracking-wide shadow-sm shadow-[#D95D39]/25 transition-colors disabled:opacity-60"
         >
           {submitting ? (
             <>

@@ -7,23 +7,23 @@ export const APP_CONFIG = {
   frontendPort: 3009,
   navShowcaseLabel: "Eyewear Catalog",
   theme: {
-  "heroBg": "from-[#09090B] via-[#18181B] to-[#27272A]",
-  "accentBg": "bg-cyan-600 hover:bg-cyan-700 text-white",
-  "accentText": "text-cyan-700",
-  "accentSoft": "bg-cyan-50 text-cyan-900 border-cyan-200",
-  "badgeDark": "bg-cyan-400/15 text-cyan-200 border-cyan-400/30",
-  "surfaceTint": "bg-zinc-50",
-  "primaryHex": "#18181B",
-  "accentHex": "#0891B2"
+  "heroBg": "from-[#2D1B14] via-[#3A241B] to-[#4A2E22]",
+  "accentBg": "bg-[#D95D39] hover:bg-[#BF4B2A] text-[#FFFDF9]",
+  "accentText": "text-[#D95D39]",
+  "accentSoft": "bg-[#F6E7D4] text-[#2D1B14] border-[#E6D5C1]",
+  "badgeDark": "bg-[#4A6B53]/20 text-[#FDF6EC] border-[#4A6B53]/40",
+  "surfaceTint": "bg-[#FDF6EC]",
+  "primaryHex": "#2D1B14",
+  "accentHex": "#D95D39"
 },
   inquiryTypes: [
   {
     "value": "eye_exam",
-    "label": "Book Computerized Eye Exam"
+    "label": "Book Comprehensive Digital Eye Exam"
   },
   {
     "value": "frame_styling",
-    "label": "Frame Styling & Store Visit"
+    "label": "Frame Styling & Studio Visit"
   },
   {
     "value": "contact_lens_trial",
@@ -31,7 +31,7 @@ export const APP_CONFIG = {
   },
   {
     "value": "warranty_repair",
-    "label": "Warranty Claim / Frame Repair"
+    "label": "Warranty Claim / Frame Adjustment"
   },
   {
     "value": "general",
@@ -41,25 +41,25 @@ export const APP_CONFIG = {
   extraFields: [
   {
     "key": "preferred_branch",
-    "label": "Preferred Optical Store",
-    "placeholder": "e.g., Jubilee Hills Flagship Studio"
+    "label": "Preferred Optical Studio",
+    "placeholder": "e.g., SoHo Flagship, NY / Silver Lake, LA"
   },
   {
     "key": "eyewear_need",
     "label": "Primary Vision Requirement",
-    "placeholder": "e.g., Progressive Lenses / Blue-Cut / Sunglasses"
+    "placeholder": "e.g., Progressive Lenses / Blue-Light / Sunglasses"
   }
 ],
   workflowSteps: [
   {
     "step": "01",
-    "title": "Computerized Eye Exam",
-    "desc": "Precision optometry testing with digital prescription archiving inside thrumble.opticals."
+    "title": "Digital Optometry Exam",
+    "desc": "Precision clinical optometry testing with digital prescription archiving inside thrumble.opticals."
   },
   {
     "step": "02",
     "title": "Curated Frame & Lens Pairing",
-    "desc": "Match authentic designer frames with high-index, blue-cut, photochromic, or progressive optics."
+    "desc": "Match independent designer frames with high-index, blue-light, photochromic, or progressive optics."
   },
   {
     "step": "03",
@@ -69,20 +69,20 @@ export const APP_CONFIG = {
   {
     "step": "04",
     "title": "Custom Fit & Lifelong Care",
-    "desc": "Precision temple fitting, GST warranty protection, and complimentary ultrasonic tune-ups."
+    "desc": "Precision temple fitting, FSA/HSA itemized receipts, warranty protection, and complimentary ultrasonic tune-ups."
   }
 ],
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
   "site_name": "thrumble.opticals",
-  "tagline": "Precision Optometry, Designer Eyewear & Optical Lab ERP",
+  "tagline": "Independent Eyewear Atelier, Optometry Studios & Optical Lab ERP",
   "logo_text": "thrumble.opticals",
-  "announcement_bar": "Complimentary Digital Eye Exam & Blue-Cut Lens Upgrade Consultation at All Optical Stores",
+  "announcement_bar": "FSA / HSA & Vision Insurance Friendly \u2022 Complimentary Digital Eye Exam Consultation at All US Studios",
   "announcement_active": true,
-  "hero_badge": "Clinical Optometry \u2022 Live Eyewear & Lab ERP",
+  "hero_badge": "Clinical Optometry \u2022 Independent US Eyewear & Lab ERP",
   "hero_title": "Crystal-Clear Vision, Designer Frames & In-House Precision Lens Lab",
-  "hero_subtitle": "Browse authentic designer frames, digital progressive and blue-cut lenses, global eyewear brands, and store branches with optical labs \u2014 powered live by thrumble.opticals ERP.",
+  "hero_subtitle": "Browse independent designer frames, digital progressive and blue-light lenses, FSA/HSA-eligible eyewear, and US studio locations with in-house optical labs \u2014 powered live by thrumble.opticals ERP.",
   "hero_cta_text": "Book Digital Eye Exam",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Explore Eyewear Catalog",
@@ -111,22 +111,22 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "features_section_title": "Clinical Precision Meets Contemporary Eyewear Style",
-  "features_section_subtitle": "From automated eye measurements and prescription archiving to in-house edging labs and warranty care.",
+  "features_section_subtitle": "From automated eye measurements and prescription archiving to in-house edging labs, FSA/HSA billing, and lifelong care.",
   "features_json": [
     {
-      "title": "Computerized Optometry Exams",
-      "description": "Precision autorefractometry, binocular balancing, and digital prescription archiving.",
+      "title": "Comprehensive Optometry Exams",
+      "description": "Precision autorefractometry, binocular balancing, and digital prescription archiving by licensed Doctors of Optometry.",
       "icon": "eye",
       "badge": "Clinical"
     },
     {
-      "title": "Curated Designer Frames",
-      "description": "Titanium, acetate, rimless, and featherweight frames sized for every face geometry.",
+      "title": "Curated Independent Frames",
+      "description": "Japanese titanium, Italian acetate, rimless, and featherweight frames tailored to every face geometry.",
       "icon": "glasses",
       "badge": "Frames"
     },
     {
-      "title": "High-Index & Blue-Cut Lenses",
+      "title": "High-Index & Blue-Light Lenses",
       "description": "Anti-glare, photochromic, polarized, and digital freeform progressive lens engineering.",
       "icon": "sparkles",
       "badge": "Optics"
@@ -144,64 +144,64 @@ export const DEFAULT_CMS: CmsContent = {
       "badge": "Contacts"
     },
     {
-      "title": "Warranty & Precision Repairs",
-      "description": "Ultrasonic cleaning, nose-pad tuning, hinge repairs, and verified lens coating warranties.",
+      "title": "FSA / HSA & Warranty Care",
+      "description": "Itemized vision insurance receipts, ultrasonic cleaning, nose-pad tuning, and verified lens coating warranties.",
       "icon": "wrench",
       "badge": "Aftercare"
     }
   ],
-  "showcase_title": "Live Eyewear Catalog, Designer Brands & Store Branches",
-  "showcase_subtitle": "Synced directly from our thrumble.opticals Laravel ERP \u2014 filter frames, prescription lenses, and contact lenses by category and brand.",
+  "showcase_title": "Live Eyewear Catalog, Designer Brands & US Studios",
+  "showcase_subtitle": "Synced directly from our thrumble.opticals Laravel ERP \u2014 filter frames, prescription lenses, and contact lenses in USD by category and brand.",
   "testimonials_json": [
     {
-      "name": "Anirudh Menon",
+      "name": "Liam McAllister",
       "role": "Product Designer",
-      "organization": "Progressive Blue-Cut Order",
-      "quote": "The optometrist took 25 thorough minutes measuring my exact pupillary distance \u2014 zero eye strain from day one.",
+      "organization": "SoHo Studio, New York",
+      "quote": "The optometrist spent 25 thorough minutes measuring my exact pupillary distance and accepted my FSA card seamlessly \u2014 zero eye strain from day one.",
       "rating": 5
     },
     {
-      "name": "Sonalika Bose",
+      "name": "Maya Cruz",
       "role": "Architect",
-      "organization": "Titanium Rimless Frame",
+      "organization": "Silver Lake Studio, Los Angeles",
       "quote": "Having an in-house lab meant my high-index lenses were fitted, QC-checked, and ready in under 24 hours.",
       "rating": 5
     },
     {
-      "name": "Dr. Vivek Kulkarni",
+      "name": "Dr. Nathan Coleman",
       "role": "Repeat Patron",
-      "organization": "Contact Lens & Sunglasses",
-      "quote": "They keep my entire prescription history on file so reordering sunglasses or contact lenses takes two minutes.",
+      "organization": "South Congress Studio, Austin",
+      "quote": "They keep my entire prescription history on file and provide itemized vision insurance receipts so reordering sunglasses or contacts takes two minutes.",
       "rating": 5
     }
   ],
   "faq_json": [
     {
-      "question": "Are the frames, lenses, and brands shown live from your store inventory?",
-      "answer": "Yes! Every product SKU, MRP, selling price, brand, category, and branch lab badge loads directly from thrumble.opticals ERP."
+      "question": "Are the frames, lenses, and brands shown live from your studio inventory?",
+      "answer": "Yes! Every product SKU, retail price, studio USD price, brand, category, and in-house lab badge loads directly from thrumble.opticals ERP."
     },
     {
-      "question": "How do I book an eye test or frame styling appointment?",
-      "answer": "Submit your preferred store branch and time slot via our Contact page; our optical store managers see it immediately in the Admin Panel."
+      "question": "How do I book an eye exam or frame styling appointment?",
+      "answer": "Submit your preferred US studio and time slot via our Contact page; our optical studio managers see it immediately in the Admin Panel."
     },
     {
       "question": "Do you craft high-power and progressive lenses in-house?",
-      "answer": "Yes, our lab-equipped branches process digital prescriptions through barcode-tracked Lab Job Cards and strict Quality Control."
+      "answer": "Yes, our lab-equipped studios in New York and Los Angeles process digital prescriptions through barcode-tracked Lab Job Cards and strict Quality Control."
     },
     {
-      "question": "What warranty covers lenses and frames?",
-      "answer": "All branded frames and coated prescription lenses include official manufacturer and coating warranties logged on your GST invoice."
+      "question": "What warranty covers lenses and frames, and do you accept FSA/HSA?",
+      "answer": "All branded frames and coated prescription lenses include official manufacturer and coating warranties, and we accept FSA/HSA cards with itemized receipts for vision insurance reimbursement."
     }
   ],
   "cta_banner_title": "See the World in Sharper Detail",
-  "cta_banner_subtitle": "Book a complimentary computerized eye checkup or visit your nearest thrumble.opticals studio.",
-  "cta_banner_button_text": "Schedule Eye Checkup",
+  "cta_banner_subtitle": "Book a comprehensive digital eye exam or visit our studios in New York, Los Angeles, Austin, or Seattle.",
+  "cta_banner_button_text": "Schedule Eye Exam",
   "cta_banner_button_link": "/contact",
   "about_title": "About thrumble.opticals",
-  "about_subtitle": "Combining clinical optometry, precision lens manufacturing, and curated eyewear fashion.",
-  "about_story": "thrumble.opticals bridges the gap between clinical eye-care precision and modern eyewear design. Powered by our Optical Store & Lab ERP, we maintain longitudinal customer prescription records, stock authentic global frame and lens brands, and track every pair through our optical edging laboratory and quality-control desk for guaranteed visual comfort.",
-  "mission": "To deliver accurate clinical vision care and impeccably crafted eyewear with honest pricing and lifelong aftercare.",
-  "vision": "To be the most trusted optical studio network where precision optometry and contemporary style elevate everyday sight.",
+  "about_subtitle": "Combining clinical optometry, precision lens manufacturing, and independent eyewear design.",
+  "about_story": "thrumble.opticals bridges the gap between clinical eye-care precision and independent American eyewear design. Powered by our Optical Studio & Lab ERP, we maintain longitudinal customer prescription records, stock authentic global frame and lens houses, accept FSA/HSA benefits, and track every pair through our optical edging laboratory and quality-control desk for guaranteed visual comfort.",
+  "mission": "To deliver accurate clinical vision care and impeccably crafted eyewear with transparent USD pricing and lifelong aftercare.",
+  "vision": "To be the most trusted independent optical studio network where precision optometry and contemporary style elevate everyday sight.",
   "values_json": [
     {
       "title": "Optical Accuracy",
@@ -209,45 +209,45 @@ export const DEFAULT_CMS: CmsContent = {
     },
     {
       "title": "100% Authenticity",
-      "description": "Authorized dealer for genuine frame houses and certified optical lens makers."
+      "description": "Authorized dealer for independent frame houses and certified optical lens makers."
     },
     {
       "title": "Lifelong Aftercare",
-      "description": "Complimentary adjustments, cleanings, and transparent repair & warranty support."
+      "description": "Complimentary adjustments, cleanings, FSA/HSA documentation, and transparent warranty support."
     }
   ],
   "team_json": [
     {
-      "name": "Dr. Rohini Subramanian, M.Optom",
+      "name": "Dr. Abigail Pierce, OD",
       "role": "Chief Clinical Optometrist",
       "bio": "16 years specializing in binocular vision, progressive adaptation, and specialty contact lenses."
     },
     {
-      "name": "Arjun Malhotra",
+      "name": "Lucas Chang",
       "role": "Head of Eyewear Curation",
-      "bio": "Sources ergonomic titanium, Japanese acetate, and lightweight performance eyewear."
+      "bio": "Sources ergonomic Japanese titanium, Italian acetate, and lightweight performance eyewear."
     },
     {
-      "name": "Satish Deshpande",
+      "name": "Daniel Fletcher",
       "role": "Optical Lab & QC Director",
       "bio": "Leads precision digital edging, lens tinting, and multi-point quality assurance."
     }
   ],
   "contact_email": "care@thrumble-opticals.com",
-  "contact_phone": "+91 40 2354 6700",
-  "contact_address": "Studio 12, Jubilee Hills Road No. 36, Hyderabad, Telangana 500033",
-  "business_hours": "Mon \u2013 Sun: 10:00 AM \u2013 9:00 PM IST",
+  "contact_phone": "+1 (512) 555-0183",
+  "contact_address": "1510 South Congress Avenue, Suite 104, Austin, TX 78704",
+  "business_hours": "Mon \u2013 Sun: 10:00 AM \u2013 7:00 PM EST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Personal & Optical Information Collected\nWhen you book an eye test, inquire about eyewear, or place an order with thrumble.opticals, we collect your name, contact details, preferred branch, and (during optometry visits) eye measurements and spectacle/contact lens prescriptions.\n\n## 2. How We Use Your Data\nWe use your information to schedule optometry exams, craft custom lenses in our optical lab, fulfill warranty or repair requests, and provide easy future reorders.\n\n## 3. Protection of Prescription Records\nOptical prescriptions, eye measurements, and customer billing histories are securely archived inside our access-controlled Optical ERP.\n\n## 4. No Third-Party Sale\nWe never sell customer data. Details are shared only with authorized lens laboratories when fabricating specialized custom optics.\n\n## 5. Privacy Contact\nTo request a copy of your prescription or update your inquiry data, write to care@thrumble-opticals.com.",
-  "terms_of_service_content": "## 1. Product Catalog & Pricing\nEyewear frames, lenses, and prices listed on this site are synced from thrumble.opticals ERP and include or specify applicable GST as shown at checkout in store.\n\n## 2. Custom Prescription Lenses\nPrescription lenses are custom-edged to your individual optical parameters and frame geometry; once lab processing begins, custom lens orders cannot be cancelled except under our adaptation guarantee.\n\n## 3. Adaptation & Warranty Support\nWe offer a 14-day prescription adaptation check and honor manufacturer warranties against coating peeling or manufacturing defects.\n\n## 4. Eye Examination Notice\nOptometry eye exams screen for refractive accuracy and visual comfort; for medical ocular pathology, our optometrists will refer you to an ophthalmologist.\n\n## 5. Governing Law\nThese terms are governed by the laws of India, subject to the jurisdiction of courts in Hyderabad, Telangana.",
-  "footer_description": "Precision optometry, authentic designer eyewear & in-house optical lab powered by thrumble.opticals ERP.",
+  "privacy_policy_content": "## 1. Personal & Optical Information Collected\nWhen you book an eye exam, inquire about eyewear, or place an order with thrumble.opticals, we collect your name, contact details, preferred studio, and (during optometry visits) eye measurements and spectacle/contact lens prescriptions.\n\n## 2. How We Use Your Data\nWe use your information to schedule optometry exams, craft custom lenses in our optical lab, prepare FSA/HSA and vision insurance itemized receipts, fulfill warranty or repair requests, and enable effortless future reorders.\n\n## 3. Protection of Prescription Records\nOptical prescriptions, eye measurements, and customer billing histories are securely archived inside our access-controlled Optical ERP in alignment with US healthcare privacy standards and applicable state privacy laws, including the California Consumer Privacy Act (CCPA) and New York SHIELD Act.\n\n## 4. No Third-Party Sale\nWe never sell customer data. Details are shared only with authorized lens laboratories when fabricating specialized custom optics or with vision insurance carriers at your explicit request.\n\n## 5. Privacy Contact\nTo request a copy of your prescription or exercise your CCPA/state privacy rights, write to care@thrumble-opticals.com.",
+  "terms_of_service_content": "## 1. Product Catalog & Pricing\nEyewear frames, lenses, and USD prices listed on this site are synced from thrumble.opticals ERP. Applicable state sales tax (where required for non-prescription eyewear) is calculated at studio checkout. Eligible purchases qualify for FSA/HSA payment and itemized out-of-network vision insurance receipts.\n\n## 2. Custom Prescription Lenses\nPrescription lenses are custom-edged to your individual optical parameters and frame geometry; once lab processing begins, custom lens orders cannot be cancelled except under our adaptation guarantee.\n\n## 3. Adaptation & Warranty Support\nWe offer a 30-day prescription adaptation check and honor manufacturer warranties against coating peeling or manufacturing defects.\n\n## 4. Eye Examination Notice\nOptometry eye exams screen for refractive accuracy and visual comfort; for medical ocular pathology, our licensed optometrists will refer you to an ophthalmologist. Copies of your finalized prescription are provided in compliance with the FTC Eyeglass Rule.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of New York, USA (and applicable California consumer protections including CCPA for California residents), subject to the jurisdiction of courts in New York County, NY.",
+  "footer_description": "Independent eyewear atelier, clinical optometry & in-house optical labs powered by thrumble.opticals ERP.",
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/opticals-erp",
     "twitter": "https://x.com/opticals_erp",
     "instagram": "https://instagram.com/opticals.erp"
   },
-  "primary_color": "#18181B",
-  "accent_color": "#0891B2"
+  "primary_color": "#2D1B14",
+  "accent_color": "#D95D39"
 };
 
 export const FALLBACK_ERP: Record<string, any> = {
@@ -304,28 +304,28 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "Eyeglasses & Frames",
       "slug": "frames",
       "type": "frame",
-      "default_tax_rate": 12
+      "default_tax_rate": 0
     },
     {
       "id": 2,
       "name": "Prescription Lenses",
       "slug": "lenses",
       "type": "lens",
-      "default_tax_rate": 12
+      "default_tax_rate": 0
     },
     {
       "id": 3,
       "name": "Contact Lenses",
       "slug": "contact-lenses",
       "type": "contact_lens",
-      "default_tax_rate": 12
+      "default_tax_rate": 0
     },
     {
       "id": 4,
       "name": "Polarized Sunglasses",
       "slug": "sunglasses",
       "type": "sunglass",
-      "default_tax_rate": 18
+      "default_tax_rate": 8.875
     }
   ],
   "products": [
@@ -336,9 +336,9 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "FeatherLite Beta-Titanium Rimless Frame",
       "sku": "OPT-FRM-101",
       "product_type": "frame",
-      "mrp": 11500,
-      "selling_price": 9800,
-      "tax_rate": 12,
+      "mrp": 395,
+      "selling_price": 345,
+      "tax_rate": 0,
       "model_no": "ST-5521"
     },
     {
@@ -348,9 +348,9 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "Heritage Tortoise Acetate Clubframe",
       "sku": "OPT-FRM-204",
       "product_type": "frame",
-      "mrp": 8900,
-      "selling_price": 7650,
-      "tax_rate": 12,
+      "mrp": 245,
+      "selling_price": 195,
+      "tax_rate": 0,
       "model_no": "RB-5154"
     },
     {
@@ -360,9 +360,9 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "Digital BlueGuard 1.67 Thin Anti-Glare Lens Pair",
       "sku": "OPT-LNS-310",
       "product_type": "lens",
-      "mrp": 7200,
-      "selling_price": 6200,
-      "tax_rate": 12,
+      "mrp": 185,
+      "selling_price": 145,
+      "tax_rate": 0,
       "model_no": "ZS-BG167"
     },
     {
@@ -372,9 +372,9 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "Varilux Freeform Progressive Photochromic Lenses",
       "sku": "OPT-LNS-405",
       "product_type": "lens",
-      "mrp": 14800,
-      "selling_price": 12900,
-      "tax_rate": 12,
+      "mrp": 380,
+      "selling_price": 325,
+      "tax_rate": 0,
       "model_no": "ES-VXP"
     },
     {
@@ -384,9 +384,9 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "Oasys Hydraluxe Daily Breathable (30 Pack)",
       "sku": "OPT-CL-512",
       "product_type": "contact_lens",
-      "mrp": 2800,
-      "selling_price": 2450,
-      "tax_rate": 12,
+      "mrp": 78,
+      "selling_price": 65,
+      "tax_rate": 0,
       "model_no": "ACV-30D"
     },
     {
@@ -396,40 +396,50 @@ export const FALLBACK_ERP: Record<string, any> = {
       "name": "Holbrook Prizm Polarized Performance Sunglasses",
       "sku": "OPT-SUN-602",
       "product_type": "sunglass",
-      "mrp": 12400,
-      "selling_price": 10900,
-      "tax_rate": 18,
+      "mrp": 265,
+      "selling_price": 225,
+      "tax_rate": 8.875,
       "model_no": "OO-9102"
     }
   ],
   "branches": [
     {
       "id": 1,
-      "name": "Jubilee Hills Flagship & Lab",
-      "code": "HYD-JH",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "phone": "+91 40 2354 6700",
+      "name": "SoHo Flagship & Optical Lab",
+      "code": "NYC-SH",
+      "city": "New York",
+      "state": "NY",
+      "phone": "+1 (212) 555-0176",
       "has_lab": true,
       "is_headquarters": true
     },
     {
       "id": 2,
-      "name": "Banjara Hills Vision Studio",
-      "code": "HYD-BH",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "phone": "+91 40 2354 6705",
+      "name": "Silver Lake Vision Studio & Lab",
+      "code": "LA-SL",
+      "city": "Los Angeles",
+      "state": "CA",
+      "phone": "+1 (323) 555-0149",
       "has_lab": true,
       "is_headquarters": false
     },
     {
       "id": 3,
-      "name": "Gachibowli Tech Park Clinic",
-      "code": "HYD-GB",
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "phone": "+91 40 2354 6710",
+      "name": "South Congress Eyewear Atelier",
+      "code": "ATX-SC",
+      "city": "Austin",
+      "state": "TX",
+      "phone": "+1 (512) 555-0183",
+      "has_lab": false,
+      "is_headquarters": false
+    },
+    {
+      "id": 4,
+      "name": "Capitol Hill Optometry Studio",
+      "code": "SEA-CH",
+      "city": "Seattle",
+      "state": "WA",
+      "phone": "+1 (206) 555-0162",
       "has_lab": false,
       "is_headquarters": false
     }
