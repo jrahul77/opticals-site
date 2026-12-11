@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+:root {
+  --font-display: "Fraunces";
+  --font-body: "Sora";
+}
+
+
 @theme inline {
   --font-display: var(--font-display), Georgia, ui-serif, serif;
   --font-body: var(--font-body), ui-sans-serif, system-ui, sans-serif;
