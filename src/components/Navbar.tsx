@@ -100,7 +100,7 @@ export function Navbar({
           </span>
 
           <a
-            href={apiBaseUrl}
+            href="https://opticals.themestacker.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 text-xs font-medium text-[#6B4F43] hover:text-[#2D1B14] px-3.5 py-2 rounded-full border border-[#E6D5C1] bg-[#FFFDF9] hover:border-[#2D1B14] transition-colors"
@@ -148,7 +148,7 @@ export function Navbar({
           </div>
           <div className="pt-4 border-t border-[#E6D5C1] flex flex-col gap-2.5">
             <a
-              href={apiBaseUrl}
+              href="https://opticals.themestacker.com"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full text-center px-5 py-2.5 rounded-full text-xs font-semibold border border-[#E6D5C1] bg-[#FFFDF9] text-[#2D1B14] hover:border-[#2D1B14] transition-colors"

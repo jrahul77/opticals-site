@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Check, Database, Star } from "lucide-react";
+import { ArrowRight, Check, Database, Star } from "lucide-react";
 import { fetchHomepageData } from "@/lib/api";
 import { APP_CONFIG } from "@/lib/defaults";
 import { Navbar } from "@/components/Navbar";
@@ -131,14 +131,6 @@ export default async function HomePage() {
                         {connected ? "Live Optical ERP" : "Atelier Ready"}
                       </span>
 
-                      <a
-                        href={`${apiBaseUrl}/website-cms`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#FFFDF9]/10 hover:bg-[#D95D39] border border-[#F6E7D4]/25 text-xs font-semibold text-[#FDF6EC] transition-colors"
-                      >
-                        Edit CMS <ArrowUpRight className="w-3.5 h-3.5" />
-                      </a>
                     </div>
 
                     <div className="relative z-10 pb-5 border-b border-[#4A2E22]">
